@@ -14,7 +14,7 @@
     "test:ui": "vitest --ui"
   },
   "dependencies": {
-    "@genkit-ai/googleai": "^1.16.0",
+    "@genkit-ai/googleai": "^1.28.0",
     "@genkit-ai/next": "^1.16.0",
     "@hookform/resolvers": "^5.2.1",
     "@radix-ui/react-accordion": "^1.2.11",
